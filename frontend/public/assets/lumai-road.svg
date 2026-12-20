@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 44" fill="none">
+  <defs>
+    <linearGradient id="overpass" x1="4" y1="38" x2="43" y2="5" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#39B6FA"/><stop offset="1" stop-color="#91F1FF"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#overpass)" d="M1 39 16 10Q19 4 26 4H44L40 12H27Q24 12 22 16L10 39Z"/>
+  <path fill="#F2FBFF" d="M14 39 24 19Q26 15 31 15H39L35 23H32Q30 23 29 25L26 31H40L36 39Z"/>
+  <path fill="url(#overpass)" d="M33 28 37 20H46L42 28Z"/>
+</svg>

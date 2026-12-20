@@ -1,0 +1,12 @@
+# 城市交通智脑 —— 后端运行依赖（Python 3.11+，在 backend/ 下 pip install -r requirements.txt）
+fastapi==0.168.1
+uvicorn==0.58.0
+httpx==0.29.0
+openai==3.72.0            # OpenAI 兼容协议客户端（BaseURL 可配，任意兼容端点均可）
+apscheduler==3.11.3       # 定时采集与事件巡检
+python-docx==1.2.0        # 治理报告导出 docx
+python-multipart==0.0.35  # 知识库文件上传
+numpy==2.5.5              # 知识库向量余弦检索
+requests==2.34.2          # anysearch 本地 CLI 模式
+pydantic==2.14.4
+eclipse-sumo==1.29.0      # 微观交通仿真（自带二进制，约 300MB；不需要可去掉，自动回退解析模型）
